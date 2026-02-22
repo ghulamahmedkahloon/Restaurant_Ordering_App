@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    font-family: 'Smythe',sans-serif;
+    overflow-x: hidden;
+} 
+
+/* Utillity Class */
+.hidden {
+    display: none;
+}
+
+/* A div for having the position relative */
+.heading {
+    position: relative;
+}
+/* For width of the burger image */
+header img {
+    width: 100vw;
+    height: 25vh;
+}
+/* The text inside the header */
+.heading-title {
+    position: absolute;
+    top: 18px;
+    color: #ffffff;
+    left: 18px;
+}
+.heading-title h1 {
+    margin-bottom: 0;
+}
+.heading-title p {
+    margin-top: 5px;
+}
+
+/* Item in the menu */
+.item {
+    display: flex;
+    border-bottom: 0.5px solid grey;
+    box-shadow: 0px 1px 0px grey;
+}
+.item-info {
+    flex-basis: 50%;
+}
+.item-emoji {
+    flex-basis: 30%;
+    text-align: center;
+    font-size: 3rem;
+}
+.item-name {
+    margin-bottom: 0;
+}
+.ingredients {
+    margin-top: 5px;
+    color: grey;
+}
+.price {
+    font-weight: 600;
+}
+.add-btn {
+    background-color: #ffffff;
+    height: 35px;
+    width: 35px;
+    align-self: center;
+    box-shadow: 1px;
+    border-radius: 50%;
+}
+.add-btn:hover,
+.add-btn:focus {
+    background-color: grey;
+    color: #ffffff;
+}
+.add-btn:active {
+    color: aqua;
+}
+
+/* Following is the css for the bill */
+#menu,
+#bill {
+    width: 100vw;
+}
+.bill-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+.temporary-order-text {
+    text-align: center;
+    font-size: 1.6rem;
+}
+.cart-items-list {
+    list-style: none;
+}
+.cart-item {
+    display: flex;
+    align-items: center;
+    padding: 0 1em;
+    justify-content: space-between;
+    font-size: 2rem;
+}
+.bill-separator {
+    width: 75%;
+    height: 2px;
+    background-color:gray;
+    border: none;
+    margin: 20px auto;
+}
+.order-btn,
+.pay-btn {
+    display: block;
+    background-color: #16DB99;
+    color: white;
+    border: none;
+}
+.order-btn{
+    margin: 5px auto;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 2rem;
+}
+.pay-btn {
+    margin: 7px auto;
+    padding: 4px 80px;
+    font-size: 1.5rem;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+.order-btn:hover,
+.order-btn:focus,
+.pay-btn:hover,
+.pay-btn:focus {
+    color: black;
+}
+.card {
+    position: fixed;
+    background-color: white;
+    border: 2px solid #16DB99;
+    text-align: center;
+    width: 270px;
+    top: 30%;
+    left: 23%;
+}
+.card-field {
+    margin-bottom: 15px;
+    padding: 5px;
+    border: 2px solid #16DB99;
+}
+.confirmation {
+    background-color: #ECFDF5;
+    color: #065F46;
+    padding: 2em;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.remove-option {
+    color: #BBBBBB;
+    font-size: 1.3rem;
+}
+.remove-option:hover,
+.remove-option:focus,
+.remove-option:active {
+    color: blue;
+}
